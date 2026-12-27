@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "1c0822ac297db9ccb28341559672b2da",
+    "content-hash": "52f068a1cc078455453615a390741fbc",
     "packages": [
         {
             "name": "nikic/php-parser",
@@ -10780,7 +10780,7 @@
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
-        "php": "~8.4.29 || ^8.5.14"
+        "php": "~8.4.29 || ~8.5.14 || ^8.6.1"
     },
     "platform-dev": {},
     "platform-overrides": {

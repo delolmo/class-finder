@@ -7,7 +7,7 @@ Find the instantiable classes declared in a directory, optionally narrowed to th
 
 ## Requirements
 
-* PHP ~8.4.29 || ^8.5.14
+* PHP ~8.4.29 || ~8.5.14 || ^8.6.1
 
 ## Installation
 

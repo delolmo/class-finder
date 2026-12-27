@@ -24,7 +24,7 @@
         "issues": "https://github.com/delolmo/class-finder/issues"
     },
     "require": {
-        "php": "~8.4.29 || ^8.5.14",
+        "php": "~8.4.29 || ~8.5.14 || ^8.6.1",
         "nikic/php-parser": "^5.9",
         "symfony/finder": "^7.4 || ^8.1"
     },

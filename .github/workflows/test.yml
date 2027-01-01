@@ -25,6 +25,8 @@ jobs:
             floor: '8.4.29'
           - php: '8.5'
             floor: '8.5.14'
+          - php: '8.6'
+            floor: '8.6.1'
 
     steps:
       - name: Checkout
